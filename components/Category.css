@@ -1,0 +1,21 @@
+#category{
+    padding: 20px;
+    background:white;
+   
+}
+.category-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 10px;
+
+}
+
+.category-card img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
